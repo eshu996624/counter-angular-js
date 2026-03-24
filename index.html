@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-app="demo">
+
+<div ng-controller="c2">
+<h3>Count: {{num}}</h3>
+<button ng-click="add()">Click</button>
+</div>
+
+<script>
+var b = angular.module("demo", []);
+b.controller("c2", function($scope){
+$scope.num = 0;
+$scope.add = function(){
+$scope.num = $scope.num + 1;
+};
+});
+</script>
+
+</body>
+</html>
